@@ -1,0 +1,30 @@
+/* ChatbotToggle.css */
+
+.chatbot-toggle-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.chatbot-toggle-btn:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.chatbot-toggle-btn.open {
+  background-color: var(--color-primary-active);
+}
+
+/* When Chatbot is open, Chatbot component handles its own styles for position and size */

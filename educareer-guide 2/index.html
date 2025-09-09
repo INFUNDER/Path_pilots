@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCareerGuide - One-Stop Personalized Career & Education Advisor</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>EduCareerGuide</h2>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#assessment" class="nav-link" data-section="assessment">Assessment</a>
+                <a href="#careers" class="nav-link" data-section="careers">Careers</a>
+                <a href="#colleges" class="nav-link" data-section="colleges">Colleges</a>
+                <a href="#profile" class="nav-link" data-section="profile">Profile</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section active">
+        <div class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Discover Your Perfect Career Path</h1>
+                    <p class="hero-subtitle">Personalized guidance for choosing the right stream, college, and career based on your interests and aptitude</p>
+                    <button class="btn btn--primary btn--lg" onclick="startAssessment()">Take Free Assessment</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">1.6 Cr+</span>
+                        <span class="stat-label">Students Declined</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">500K+</span>
+                        <span class="stat-label">Target Users</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">85%</span>
+                        <span class="stat-label">Career Clarity</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Problem Statement -->
+            <div class="problem-section">
+                <h2>The Crisis in Government College Enrollment</h2>
+                <div class="problem-content">
+                    <div class="problem-text">
+                        <p>Government degree colleges face a severe enrollment decline - not due to poor infrastructure, but due to lack of awareness and career guidance. Students struggle to understand:</p>
+                        <ul>
+                            <li>Which subject stream aligns with their interests</li>
+                            <li>What career opportunities different degrees unlock</li>
+                            <li>How to choose based on future prospects</li>
+                            <li>The value of graduation versus short-term courses</li>
+                        </ul>
+                    </div>
+                    <div class="chart-container" style="position: relative; height: 300px;">
+                        <canvas id="enrollmentChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- State-wise Impact -->
+            <div class="impact-section">
+                <h2>State-wise Enrollment Decline Impact</h2>
+                <div class="chart-container" style="position: relative; height: 400px;">
+                    <canvas id="stateChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Solution Overview -->
+            <div class="solution-section">
+                <h2>Our Solution: EduCareerGuide Platform</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🧠</div>
+                        <h3>Aptitude Assessment</h3>
+                        <p>AI-powered quizzes to identify your strengths, interests, and optimal career streams</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🗺️</div>
+                        <h3>Career Path Mapping</h3>
+                        <p>Visual roadmaps showing career progression, salary prospects, and growth opportunities</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏫</div>
+                        <h3>College Recommendations</h3>
+                        <p>Location-based government college directory with cutoffs, fees, and facilities</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📅</div>
+                        <h3>Timeline Tracking</h3>
+                        <p>Never miss admission dates, scholarship deadlines, or entrance exam notifications</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature Comparison -->
+            <div class="comparison-section">
+                <h2>Why Choose EduCareerGuide?</h2>
+                <div class="chart-container" style="position: relative; height: 400px;">
+                    <canvas id="featureChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Impact Projections -->
+            <div class="projections-section">
+                <h2>Projected Impact</h2>
+                <div class="chart-container" style="position: relative; height: 400px;">
+                    <canvas id="impactChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assessment Section -->
+    <section id="assessment" class="section">
+        <div class="container">
+            <div class="assessment-container">
+                <div class="assessment-header">
+                    <h2>Career Aptitude Assessment</h2>
+                    <p>Answer these questions honestly to get personalized career recommendations</p>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <span class="progress-text" id="progressText">Question 1 of 12</span>
+                    </div>
+                </div>
+
+                <div class="quiz-container" id="quizContainer">
+                    <!-- Questions will be dynamically loaded here -->
+                </div>
+
+                <div class="quiz-navigation">
+                    <button class="btn btn--secondary" id="prevBtn" onclick="previousQuestion()" disabled>Previous</button>
+                    <button class="btn btn--primary" id="nextBtn" onclick="nextQuestion()">Next</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="section">
+        <div class="container">
+            <div class="results-container">
+                <h2>Your Career Assessment Results</h2>
+                <div class="results-content" id="resultsContent">
+                    <!-- Results will be dynamically loaded here -->
+                </div>
+                <button class="btn btn--primary" onclick="explorecareers()">Explore Career Paths</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section id="careers" class="section">
+        <div class="container">
+            <h2>Explore Career Paths</h2>
+            <div class="stream-tabs">
+                <button class="tab-btn active" data-stream="Science">Science</button>
+                <button class="tab-btn" data-stream="Commerce">Commerce</button>
+                <button class="tab-btn" data-stream="Arts">Arts</button>
+            </div>
+            
+            <div class="career-content">
+                <div id="career-Science" class="career-stream active">
+                    <h3>Science Stream Careers</h3>
+                    <div class="subjects-list">
+                        <span class="subject-tag">Physics</span>
+                        <span class="subject-tag">Chemistry</span>
+                        <span class="subject-tag">Mathematics</span>
+                        <span class="subject-tag">Biology</span>
+                    </div>
+                    <div class="careers-grid" id="scienceCareers">
+                        <!-- Science careers will be loaded here -->
+                    </div>
+                </div>
+
+                <div id="career-Commerce" class="career-stream">
+                    <h3>Commerce Stream Careers</h3>
+                    <div class="subjects-list">
+                        <span class="subject-tag">Accountancy</span>
+                        <span class="subject-tag">Economics</span>
+                        <span class="subject-tag">Business Studies</span>
+                    </div>
+                    <div class="careers-grid" id="commerceCareers">
+                        <!-- Commerce careers will be loaded here -->
+                    </div>
+                </div>
+
+                <div id="career-Arts" class="career-stream">
+                    <h3>Arts Stream Careers</h3>
+                    <div class="subjects-list">
+                        <span class="subject-tag">History</span>
+                        <span class="subject-tag">Political Science</span>
+                        <span class="subject-tag">Psychology</span>
+                        <span class="subject-tag">Literature</span>
+                    </div>
+                    <div class="careers-grid" id="artsCareers">
+                        <!-- Arts careers will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Colleges Section -->
+    <section id="colleges" class="section">
+        <div class="container">
+            <h2>Find Government Colleges</h2>
+            
+            <div class="college-filters">
+                <div class="filter-group">
+                    <label class="form-label">Location</label>
+                    <select class="form-control" id="locationFilter">
+                        <option value="">All Locations</option>
+                        <option value="New Delhi">New Delhi</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="form-label">Course</label>
+                    <select class="form-control" id="courseFilter">
+                        <option value="">All Courses</option>
+                        <option value="B.A.">B.A.</option>
+                        <option value="B.Sc.">B.Sc.</option>
+                        <option value="B.Com.">B.Com.</option>
+                        <option value="B.Tech">B.Tech</option>
+                        <option value="BBA">BBA</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="form-label">Category</label>
+                    <select class="form-control" id="categoryFilter">
+                        <option value="General">General</option>
+                        <option value="OBC">OBC</option>
+                        <option value="SC">SC</option>
+                        <option value="ST">ST</option>
+                    </select>
+                </div>
+                
+                <button class="btn btn--primary" onclick="filterColleges()">Search</button>
+            </div>
+            
+            <div class="colleges-grid" id="collegesGrid">
+                <!-- Colleges will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="section">
+        <div class="container">
+            <div class="profile-container">
+                <h2>Your Profile & Recommendations</h2>
+                
+                <div class="profile-content">
+                    <div class="profile-form">
+                        <h3>Personal Information</h3>
+                        <div class="form-group">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="userName" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Class</label>
+                            <select class="form-control" id="userClass">
+                                <option value="">Select Class</option>
+                                <option value="10th">10th Standard</option>
+                                <option value="12th">12th Standard</option>
+                                <option value="Graduate">Graduate</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Preferred Location</label>
+                            <input type="text" class="form-control" id="userLocation" placeholder="Enter your city/state">
+                        </div>
+                        <button class="btn btn--primary" onclick="saveProfile()">Save Profile</button>
+                    </div>
+                    
+                    <div class="recommendations">
+                        <h3>Your Recommendations</h3>
+                        <div id="userRecommendations">
+                            <p class="text-secondary">Complete your assessment to get personalized recommendations</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-section">
+                    <h3>Important Dates & Timeline</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-date">Feb 2025</div>
+                            <div class="timeline-content">
+                                <h4>College Applications Open</h4>
+                                <p>Start preparing application documents</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">Mar 2025</div>
+                            <div class="timeline-content">
+                                <h4>Entrance Exams</h4>
+                                <p>JEE, NEET, and other competitive exams</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">May 2025</div>
+                            <div class="timeline-content">
+                                <h4>Counselling Process</h4>
+                                <p>College allocation based on ranks</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">Jun 2025</div>
+                            <div class="timeline-content">
+                                <h4>Admission Finalization</h4>
+                                <p>Complete admission formalities</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>EduCareerGuide</h3>
+                    <p>Empowering students with personalized career guidance and education advisory services.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#assessment">Assessment</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#colleges">Colleges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li>Help Center</li>
+                        <li>Contact Us</li>
+                        <li>Privacy Policy</li>
+                        <li>Terms of Service</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduCareerGuide. Built for Smart India Hackathon.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

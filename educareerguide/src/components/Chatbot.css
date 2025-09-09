@@ -1,0 +1,90 @@
+.chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 320px;
+  height: 420px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-family-base);
+  z-index: 10000;
+}
+
+.chatbot-header {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: var(--font-size-lg);
+  border-top-left-radius: var(--radius-lg);
+  border-top-right-radius: var(--radius-lg);
+}
+
+.chatbot-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background: var(--color-background);
+}
+
+.chatbot-message {
+  max-width: 80%;
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  line-height: 1.4;
+  font-size: var(--font-size-md);
+}
+
+.chatbot-message.bot {
+  background: var(--color-gray-200);
+  align-self: flex-start;
+  color: var(--color-text);
+}
+
+.chatbot-message.user {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  align-self: flex-end;
+}
+
+.chatbot-input-area {
+  display: flex;
+  padding: 12px;
+  border-top: 1px solid var(--color-border);
+}
+
+.chatbot-input-area input {
+  flex: 1;
+  font-size: var(--font-size-md);
+  padding: 10px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  outline: none;
+  font-family: var(--font-family-base);
+}
+
+.chatbot-input-area input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 8px var(--color-primary);
+}
+
+.chatbot-input-area button {
+  margin-left: 8px;
+  padding: 10px 16px;
+  background: var(--color-primary);
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--color-btn-primary-text);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.chatbot-input-area button:hover {
+  background: var(--color-primary-hover);
+}

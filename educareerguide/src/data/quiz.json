@@ -1,0 +1,358 @@
+{
+  "initial": {
+    "question": "Which class are you currently in?",
+    "options": [
+      { "text": "Class 10", "value": "10" },
+      { "text": "Class 12", "value": "12" }
+    ]
+  },
+  "quizzes": {
+    "10": {
+      "streamDecisionQuiz": [
+        {
+          "question": "Which subjects do you enjoy the most?",
+          "options": [
+            { "text": "Science and Math", "code": "SCI" },
+            { "text": "Arts and Humanities", "code": "ARTS" },
+            { "text": "Commerce and Economics", "code": "COMM" },
+            { "text": "Vocational subjects", "code": "VOC" }
+          ]
+        },
+        {
+          "question": "Do you enjoy solving puzzles and mathematical problems?",
+          "options": [
+            { "text": "Yes", "code": "SCI" },
+            { "text": "Sometimes", "code": "COMM" },
+            { "text": "No", "code": "ARTS" }
+          ]
+        },
+        {
+          "question": "Are you interested in creative arts like drawing, music, or writing?",
+          "options": [
+            { "text": "Yes", "code": "ARTS" },
+            { "text": "Sometimes", "code": "VOC" },
+            { "text": "No", "code": "SCI" }
+          ]
+        },
+        {
+          "question": "Do you like managing money, sales, or business activities?",
+          "options": [
+            { "text": "Yes", "code": "COMM" },
+            { "text": "Sometimes", "code": "VOC" },
+            { "text": "No", "code": "SCI" }
+          ]
+        },
+        {
+          "question": "Do you prefer practical, hands-on work?",
+          "options": [
+            { "text": "Yes", "code": "VOC" },
+            { "text": "Sometimes", "code": "SCI" },
+            { "text": "No", "code": "ARTS" }
+          ]
+        },
+        {
+          "question": "How do you approach challenges?",
+          "options": [
+            { "text": "Analytically and logically", "code": "SCI" },
+            { "text": "Creatively and expressively", "code": "ARTS" },
+            { "text": "Strategically and with planning", "code": "COMM" },
+            { "text": "By doing and fixing things", "code": "VOC" }
+          ]
+        },
+        {
+          "question": "What type of videos or shows do you like?",
+          "options": [
+            { "text": "Science documentaries", "code": "SCI" },
+            { "text": "Drama and arts-based shows", "code": "ARTS" },
+            { "text": "Business news and debates", "code": "COMM" },
+            { "text": "DIY or technician tutorials", "code": "VOC" }
+          ]
+        },
+        {
+          "question": "Would you like to pursue a career in medicine, engineering, or research?",
+          "options": [
+            { "text": "Yes", "code": "SCI" },
+            { "text": "No", "code": "ARTS" }
+          ]
+        },
+        {
+          "question": "Are you comfortable with strict rules and structured learning?",
+          "options": [
+            { "text": "Yes", "code": "SCI" },
+            { "text": "No", "code": "ARTS" }
+          ]
+        },
+        {
+          "question": "Do you prefer working indoors or outdoors?",
+          "options": [
+            { "text": "Indoors", "code": "SCI" },
+            { "text": "Outdoors", "code": "VOC" },
+            { "text": "Flexible", "code": "ARTS" }
+          ]
+        }
+      ],
+      "aptitudeTest": [
+        {
+          "question": "What comes next: 5, 10, 15, __?",
+          "options": [
+            { "text": "20", "correct": true },
+            { "text": "18", "correct": false },
+            { "text": "25", "correct": false },
+            { "text": "10", "correct": false }
+          ]
+        },
+        {
+          "question": "If you have 12 candies and give away 5, how many are left?",
+          "options": [
+            { "text": "5", "correct": false },
+            { "text": "7", "correct": true },
+            { "text": "8", "correct": false },
+            { "text": "6", "correct": false }
+          ]
+        },
+        {
+          "question": "Which shape does not belong: square, triangle, circle, pen?",
+          "options": [
+            { "text": "Pen", "correct": true },
+            { "text": "Circle", "correct": false },
+            { "text": "Square", "correct": false },
+            { "text": "Triangle", "correct": false }
+          ]
+        },
+        {
+          "question": "Solve: 3 + (4 × 2) = ?",
+          "options": [
+            { "text": "11", "correct": true },
+            { "text": "14", "correct": false },
+            { "text": "10", "correct": false },
+            { "text": "16", "correct": false }
+          ]
+        },
+        {
+          "question": "Find the odd word: apple, mango, carrot, banana",
+          "options": [
+            { "text": "Carrot", "correct": true },
+            { "text": "Mango", "correct": false },
+            { "text": "Apple", "correct": false },
+            { "text": "Banana", "correct": false }
+          ]
+        },
+        {
+          "question": "What number is missing: 2, 4, 6, __, 10?",
+          "options": [
+            { "text": "7", "correct": false },
+            { "text": "8", "correct": true },
+            { "text": "6", "correct": false },
+            { "text": "9", "correct": false }
+          ]
+        },
+        {
+          "question": "If all roses are flowers and some flowers fade quickly, are all roses fade quickly?",
+          "options": [
+            { "text": "Yes", "correct": false },
+            { "text": "No", "correct": true }
+          ]
+        },
+        {
+          "question": "What is the capital of India?",
+          "options": [
+            { "text": "Mumbai", "correct": false },
+            { "text": "New Delhi", "correct": true },
+            { "text": "Kolkata", "correct": false },
+            { "text": "Chennai", "correct": false }
+          ]
+        },
+        {
+          "question": "Rearrange letters 'ETA' to form a word.",
+          "options": [
+            { "text": "Tea", "correct": true },
+            { "text": "Eat", "correct": true },
+            { "text": "Ate", "correct": true },
+            { "text": "Tie", "correct": false }
+          ]
+        },
+        {
+          "question": "If 5 pencils cost 20 rupees, what is the cost of 1 pencil?",
+          "options": [
+            { "text": "2 rupees", "correct": true },
+            { "text": "4 rupees", "correct": false },
+            { "text": "5 rupees", "correct": false },
+            { "text": "10 rupees", "correct": false }
+          ]
+        }
+      ]
+    },
+    "12": {
+      "degreeDecisionQuiz": [
+        {
+          "question": "Which undergraduate stream interests you the most?",
+          "options": [
+            { "text": "B.Sc (Science)", "code": "SCI" },
+            { "text": "B.A (Arts)", "code": "ARTS" },
+            { "text": "B.Com (Commerce)", "code": "COMM" },
+            { "text": "Vocational Courses", "code": "VOC" }
+          ]
+        },
+        {
+          "question": "Would you like to work in research or labs?",
+          "options": [
+            { "text": "Yes", "code": "SCI" },
+            { "text": "No", "code": "ARTS" }
+          ]
+        },
+        {
+          "question": "Are you interested in literature, history, or social sciences?",
+          "options": [
+            { "text": "Yes", "code": "ARTS" },
+            { "text": "No", "code": "SCI" }
+          ]
+        },
+        {
+          "question": "Does business, finance, or marketing excite you?",
+          "options": [
+            { "text": "Yes", "code": "COMM" },
+            { "text": "No", "code": "ARTS" }
+          ]
+        },
+        {
+          "question": "Do you prefer learning technical skills for jobs?",
+          "options": [
+            { "text": "Yes", "code": "VOC" },
+            { "text": "No", "code": "COMM" }
+          ]
+        },
+        {
+          "question": "How confident are you about your career choice?",
+          "options": [
+            { "text": "Very confident", "code": "CONFIDENT" },
+            { "text": "Somewhat sure", "code": "SURE" },
+            { "text": "Not sure yet", "code": "UNSURE" }
+          ]
+        },
+        {
+          "question": "Do you want to pursue higher studies after graduation?",
+          "options": [
+            { "text": "Yes" },
+            { "text": "No" }
+          ]
+        },
+        {
+          "question": "Which environment do you prefer?",
+          "options": [
+            { "text": "Academic and research", "code": "SCI" },
+            { "text": "Creative and artistic", "code": "ARTS" },
+            { "text": "Corporate and business", "code": "COMM" },
+            { "text": "Practical and technical", "code": "VOC" }
+          ]
+        },
+        {
+          "question": "Are you interested in entrepreneurship?",
+          "options": [
+            { "text": "Yes", "code": "COMM" },
+            { "text": "Maybe", "code": "VOC" },
+            { "text": "No" }
+          ]
+        },
+        {
+          "question": "Do you prefer theoretical or practical learning?",
+          "options": [
+            { "text": "Theoretical", "code": "SCI" },
+            { "text": "Practical", "code": "VOC" }
+          ]
+        }
+      ],
+      "aptitudeTest": [
+        {
+          "question": "If a product price increases by 10%, by what percent must sales volume increase to maintain revenue?",
+          "options": [
+            { "text": "10%", "correct": false },
+            { "text": "11.1%", "correct": true },
+            { "text": "9%", "correct": false },
+            { "text": "12%", "correct": false }
+          ]
+        },
+        {
+          "question": "What is the next number: 2, 6, 12, 20, __?",
+          "options": [
+            { "text": "30", "correct": true },
+            { "text": "28", "correct": false },
+            { "text": "32", "correct": false },
+            { "text": "26", "correct": false }
+          ]
+        },
+        {
+          "question": "Solve: 5x - 2 = 18, find x.",
+          "options": [
+            { "text": "4", "correct": false },
+            { "text": "6", "correct": true },
+            { "text": "5", "correct": false },
+            { "text": "7", "correct": false }
+          ]
+        },
+        {
+          "question": "What is the synonym of “benevolent”?",
+          "options": [
+            { "text": "Kind", "correct": true },
+            { "text": "Cruel", "correct": false },
+            { "text": "Rude", "correct": false },
+            { "text": "Selfish", "correct": false }
+          ]
+        },
+        {
+          "question": "Rearrange “NEST” to form a word.",
+          "options": [
+            { "text": "Sent", "correct": true },
+            { "text": "Tens", "correct": true },
+            { "text": "Net", "correct": false },
+            { "text": "Set", "correct": false }
+          ]
+        },
+        {
+          "question": "If speed = distance/time, what is time if distance = 100 and speed = 25?",
+          "options": [
+            { "text": "4", "correct": true },
+            { "text": "5", "correct": false },
+            { "text": "3", "correct": false },
+            { "text": "6", "correct": false }
+          ]
+        },
+        {
+          "question": "Find the odd one: Circle, Square, Triangle, Cube.",
+          "options": [
+            { "text": "Cube", "correct": true },
+            { "text": "Circle", "correct": false },
+            { "text": "Square", "correct": false },
+            { "text": "Triangle", "correct": false }
+          ]
+        },
+        {
+          "question": "If 2x + 3 = 7, what is x?",
+          "options": [
+            { "text": "2", "correct": true },
+            { "text": "3", "correct": false },
+            { "text": "1", "correct": false },
+            { "text": "4", "correct": false }
+          ]
+        },
+        {
+          "question": "Which is a pronoun?",
+          "options": [
+            { "text": "She", "correct": true },
+            { "text": "Run", "correct": false },
+            { "text": "Blue", "correct": false },
+            { "text": "Fast", "correct": false }
+          ]
+        },
+        {
+          "question": "Find the missing number: 10, 20, 40, __, 160",
+          "options": [
+            { "text": "80", "correct": true },
+            { "text": "60", "correct": false },
+            { "text": "100", "correct": false },
+            { "text": "120", "correct": false }
+          ]
+        }
+      ]
+    }
+  }
+}
